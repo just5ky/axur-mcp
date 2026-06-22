@@ -1,0 +1,33 @@
+{
+  "name": "axur-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Axur platform — read-only ticket operations",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "axur-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "axur",
+    "cybersecurity",
+    "tickets",
+    "threat-intelligence"
+  ],
+  "author": "Aakash",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.2",
+    "typescript": "^5.7.3"
+  }
+}
